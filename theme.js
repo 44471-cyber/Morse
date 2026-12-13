@@ -11,4 +11,4 @@ let currentTheme = "current";
 
 function openThemeMenu() { themeModal.showModal(); }
 
-function closeThemeMenu() { themeModal.close(); }
+function closeThemeBtn() { themeModal.close(); }
