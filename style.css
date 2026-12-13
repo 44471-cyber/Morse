@@ -16,7 +16,7 @@ body {
 
 .container {
     padding: 20px 60px;
-    border-radius: 30px;
+    border-radius: 20px;
     border: 2px solid black;
     box-shadow: 0 0 15px black;
     animation: changeColor 10s infinite;
