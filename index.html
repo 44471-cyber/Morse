@@ -28,7 +28,7 @@
             <button id="reset" style="display:none;" onclick="resetBtn()">Reset</button>
             <button id="help" onclick="helpBtn()">Help</button>
             <button id="lang" onclick="openLangMenu()">Languages</button>
-            <button id="theme" onclick="openThemeMenu()">Theme</button>
+            <button id="theme" onclick="openThemeMenu()">Themes</button>
         </div>
 
         <dialog id="helpModal">
@@ -47,6 +47,8 @@
 
         <dialog id="themeModal">
             <h1>Choose a Theme</h1>
+            <div class="themes"></div>
+            <button id="close" onclick="closeThemeBtn()">Close</button>
         </dialog>
         
         <script src="script.js"></script>
