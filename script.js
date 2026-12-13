@@ -2,7 +2,8 @@ let input = document.querySelector(".input");
 let output = document.querySelector(".output");
 let translate = document.getElementById("translate");
 let reset = document.getElementById("reset");
-let title = document.getElementById("morse-title");
+let title = document.getElementById("title");
+let helpModal = document.getElementById("helpModal");
 
 input.addEventListener("keydown", function(event) {
     if (event.key === "Enter") {
@@ -58,10 +59,6 @@ function resetBtn() {
     translate.style.display = "inline-block";
 }
 
-function helpBtn() {
-    document.querySelector('dialog').showModal();
-}
+function helpBtn() { helpModal.showModal(); }
 
-function closeHelpBtn() {
-    document.querySelector('dialog').close();
-}
+function closeHelpBtn() { helpModal.close(); }
