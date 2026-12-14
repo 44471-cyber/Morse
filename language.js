@@ -2,6 +2,9 @@ let titlePage = document.querySelector("title");
 let langModal = document.getElementById("langModal");
 let container = document.querySelector(".container");
 let btnContainer = document.querySelector(".btnContainer");
+let closeBtn = document.getElementById("close");
+let chooseLang = document.getElementById("chooseLang");
+let chooseTheme = document.getElementById("chooseTheme");
 
 let TRANSLATIONS = {
     en: {
@@ -15,6 +18,8 @@ let TRANSLATIONS = {
         helpBtn: "Help",
         langBtn: "Languages",
         themeBtn: "Themes",
+        langTitle: "Choose a Language",
+        langTheme: "Choose a Theme",
         closeBtn: "Close"
     },
     pt: {
@@ -28,6 +33,8 @@ let TRANSLATIONS = {
         helpBtn: "Ajuda",
         langBtn: "Idiomas",
         themeBtn: "Temas",
+        langTitle: "Escolha um Idioma",
+        langTheme: "Escolha um Tema",
         closeBtn: "Fechar"
     }
 };
@@ -45,8 +52,7 @@ function buildLangMenuItems() {
     if (!languages) return;
 
     languages.innerHTML = LANG_LIST.map(l => `
-        <button
-            id="${l.code}"
+        <button id="${l.code}"
             onclick="selectLang('${l.code}')">
             <p>${l.name}</p>
         </button>
@@ -67,6 +73,8 @@ function applyLang(code) {
 
     title.innerHTML = t.title;
     titlePage.innerHTML = t.title;
+    chooseLang.innerHTML = t.langTitle;
+    themeLang.innerHTML = t.themeTitle;
 
     container.innerHTML = `
         <h2>${t.input}</h2>
@@ -82,6 +90,8 @@ function applyLang(code) {
         <button id="lang" onclick="openLangMenu()">${t.langBtn}</button>
         <button id="theme" onclick="openThemeMenu()">${t.themeBtn}</button>
     `;
+
+    closeBtn.innerHTML = t.closeBtn;
 
     input = document.querySelector(".input");
     output = document.querySelector(".output");
