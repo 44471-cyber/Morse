@@ -2,7 +2,7 @@ let titlePage = document.querySelector("title");
 let langModal = document.getElementById("langModal");
 let container = document.querySelector(".container");
 let btnContainer = document.querySelector(".btnContainer");
-let closeBtn = document.getElementById("close");
+let closeBtn = document.querySelectorAll("#close");
 let chooseLang = document.getElementById("chooseLang");
 let chooseTheme = document.getElementById("chooseTheme");
 
