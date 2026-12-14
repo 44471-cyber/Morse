@@ -91,9 +91,7 @@ function applyLang(code) {
         <button id="theme" onclick="openThemeMenu()">${t.themeBtn}</button>
     `;
 
-    close.forEach(btn => {
-        btn.innerHTML = TRANSLATIONS[currentLang].closeBtn;
-    });
+    close.forEach(btn => btn.textContent = t.closeBtn);
 
     input = document.querySelector(".input");
     output = document.querySelector(".output");
