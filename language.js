@@ -19,7 +19,7 @@ let TRANSLATIONS = {
         langBtn: "Languages",
         themeBtn: "Themes",
         langTitle: "Choose a Language",
-        langTheme: "Choose a Theme",
+        themeTitle: "Choose a Theme",
         closeBtn: "Close"
     },
     pt: {
@@ -34,7 +34,7 @@ let TRANSLATIONS = {
         langBtn: "Idiomas",
         themeBtn: "Temas",
         langTitle: "Escolha um Idioma",
-        langTheme: "Escolha um Tema",
+        themeTitle: "Escolha um Tema",
         closeBtn: "Fechar"
     }
 };
