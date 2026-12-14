@@ -2,7 +2,7 @@ let titlePage = document.querySelector("title");
 let langModal = document.getElementById("langModal");
 let container = document.querySelector(".container");
 let btnContainer = document.querySelector(".btnContainer");
-let closeBtn = document.querySelectorAll("#close");
+let close = document.querySelectorAll("#close");
 let chooseLang = document.getElementById("chooseLang");
 let chooseTheme = document.getElementById("chooseTheme");
 
@@ -91,7 +91,7 @@ function applyLang(code) {
         <button id="theme" onclick="openThemeMenu()">${t.themeBtn}</button>
     `;
 
-    closeBtn.innerHTML = t.closeBtn;
+    close.innerHTML = t.closeBtn;
 
     input = document.querySelector(".input");
     output = document.querySelector(".output");
