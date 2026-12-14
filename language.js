@@ -74,7 +74,7 @@ function applyLang(code) {
     title.innerHTML = t.title;
     titlePage.innerHTML = t.title;
     chooseLang.innerHTML = t.langTitle;
-    themeLang.innerHTML = t.themeTitle;
+    chooseTheme.innerHTML = t.themeTitle;
 
     container.innerHTML = `
         <h2>${t.input}</h2>
