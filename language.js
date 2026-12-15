@@ -95,6 +95,8 @@ function applyLang(code) {
 
     input = document.querySelector(".input");
     output = document.querySelector(".output");
+    translate = document.getElementById("translate");
+    reset = document.getElementById("reset");
 }
 
 function selectLang(code) { applyLang(code); }
